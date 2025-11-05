@@ -1,4 +1,4 @@
 export const environment = {
   production: false,
-  API_URL: 'https://taxpal-final-backend-2.onrender.com'
+  API_URL: 'http://localhost:3000'  // local development
 };
